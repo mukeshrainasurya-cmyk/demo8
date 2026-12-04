@@ -1,0 +1,9 @@
+[theme]
+base = "dark"
+backgroundColor = "#04070b"
+
+[server]
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
